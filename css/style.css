@@ -1,0 +1,46 @@
+body{
+  background-color: #aea491;
+  font-family: 'Times New Roman', Times, serif;
+background-image: url("data:image/svg+xml,%3Csvg width='84' height='16' viewBox='0 0 84 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M78 7V4h-2v3h-3v2h3v3h2V9h3V7h-3zM30 7V4h-2v3h-3v2h3v3h2V9h3V7h-3zM10 0h2v16h-2V0zm6 0h4v16h-4V0zM2 0h4v16H2V0zm50 0h2v16h-2V0zM38 0h2v16h-2V0zm28 0h2v16h-2V0zm-8 0h6v16h-6V0zM42 0h6v16h-6V0z' fill='%2353239f' fill-opacity='0.16' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+
+
+.task{
+    background-color: #0A829B;
+    padding: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    
+}
+h1{
+    font-family: "Stack Sans Notch", sans-serif;
+
+}
+
+.container{
+  background: linear-gradient(rgba(0,0,0,0.3),#5e2f0d);
+box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px; 
+}
+i{
+  cursor: pointer;
+}
+.btn{
+  background-color: #9F9093;
+  transition: all 0.3s ease-in-out;
+}
+.btn:hover{
+  background-color: #9f9093c2;
+  color: white;
+}
+.btn:active{
+  transform: translate(3px,3px);
+}
+
+
+@media screen and (max-width:578px) {
+  .task{
+padding: 0.8rem;    
+  }
+  
+}
